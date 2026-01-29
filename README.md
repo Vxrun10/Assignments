@@ -31,8 +31,4 @@ fundamental programming concepts such as conditions, loops, and arithmetic opera
 
 ---
 
-## ▶️ How to Run the Programs
 
-1. Make sure Python is installed  
-   ```bash
-   python --version
